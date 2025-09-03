@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My GitHub Store</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <meta name="description" content="A simple, free e-commerce store hosted on GitHub Pages.">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo" width="128" height="32"/>
+    </div>
+    <nav>
+      <a href="cart.html">Cart <span class="badge" id="cart-badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Products</h1>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search products..." />
+      <button class="btn secondary" id="reset">Reset</button>
+    </div>
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <span id="storeName"></span>. Built on GitHub Pages.</p>
+    <p><small class="muted">Edit <code>site.config.json</code> to change store name, currency and WhatsApp number.</small></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
